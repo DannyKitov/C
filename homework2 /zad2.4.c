@@ -20,7 +20,7 @@ int main(void)
     {
         printf("%d\n", arr[i]);
     }
-    retrun 0;
+    return 0;
 }
 
 #else
